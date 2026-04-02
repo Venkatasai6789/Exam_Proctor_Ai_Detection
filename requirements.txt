@@ -1,0 +1,11 @@
+opencv-python
+mediapipe
+flask-mysqldb
+requests
+ultralytics
+face-recognition
+flask
+numpy
+torch
+torchvision
+torchaudio
